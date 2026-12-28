@@ -20,7 +20,7 @@ Os cinco computadores usam Windows 10 Pro ou Windows 11 Pro, em versão de 64 bi
 
 ## Testes internos e atendimento público
 
-O iniciador de testes internos usa uma pasta e contas próprias, com acesso apenas pelo computador atual em localhost. Seu fluxo é nome, termo único, aceite e foto/vídeo, sem solicitação de faixa etária. Os registros são identificados como teste e não comprovam maioridade ou autorização de responsável. Não misture essa base com o acervo normal.
+O preparador do Servidor usa por padrão testes internos em HTTPS na rede, com pasta e contas próprias em `dados-testes-internos-rede`. Há também um iniciador opcional para testes locais isolados em localhost, com outra pasta. Seu fluxo é nome, termo único, aceite e foto/vídeo, sem solicitação de faixa etária. Os registros são identificados como teste e não comprovam maioridade ou autorização de responsável. Não misture essa base com o acervo normal.
 
 Na operação normal, a seleção de faixa etária e as proteções para menores permanecem. A instituição deve finalizar os termos, confirmar responsabilidades e prazos e validar a conferência das autorizações antes de liberar o uso público. Também é necessária a conferência real de câmeras, microfones, rede, certificados e telas.
 
