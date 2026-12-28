@@ -2,11 +2,11 @@
 
 Versões e suporte do projeto de captura de fotos e vídeos da Nave do Conhecimento do Engenhão, sob gestão da IDACO, no Rio de Janeiro/RJ.
 
-**Versão atual: v1.11.0, destinada a testes internos.** Os termos institucionais ainda são minutas e precisam de preenchimento e aprovação antes do atendimento público. O teste interno simplificado não constitui autorização para esse atendimento.
+**Versão atual: v1.12.0, destinada a testes internos.** Os termos institucionais ainda são minutas e precisam de preenchimento e aprovação antes do atendimento público. O teste interno simplificado não constitui autorização para esse atendimento.
 
 ## Baixar os pacotes
 
-Acesse o [portal de downloads da equipe](https://espaco-memoria-engenhao.cachorraobrz.chatgpt.site/), informe a senha fornecida pelo responsável e escolha o pacote do computador:
+Acesse o [downloads no final do site do Sigil](https://wizardneko94.github.io/#espaco-memoria), informe a senha fornecida pelo responsável e escolha o pacote do computador:
 
 | Pacote | Equipamento e função |
 | --- | --- |
@@ -30,7 +30,7 @@ Os atalhos dos postos abrem o aplicativo em modo quiosque. **Ctrl+Q encerra o qu
 
 Este repositório público contém somente orientações, relatos de problemas e arquivos de distribuição cifrados. O código do programa e do portal é mantido separadamente no repositório privado `WizardNeko94/nave-engenhao-espaco-memoria-codigo`; seu acesso exige autorização no GitHub.
 
-A [release v1.11.0](https://github.com/WizardNeko94/nave-engenhao-espaco-memoria/releases/tag/v1.11.0) contém:
+A [release v1.12.0](https://github.com/WizardNeko94/nave-engenhao-espaco-memoria/releases/tag/v1.12.0) contém:
 
 - `Nave-Engenhao-Servidor-v1.11.zip.enc`
 - `Nave-Engenhao-Acesso-v1.11.zip.enc`
