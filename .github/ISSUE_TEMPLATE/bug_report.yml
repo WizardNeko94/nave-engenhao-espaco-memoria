@@ -1,0 +1,88 @@
+name: Relatar um problema
+description: Descreva uma falha no aplicativo, na instalação ou no portal de downloads.
+title: "[Problema]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Este relato ficará público. Não envie fotos, vídeos, imagens de participantes, nomes pessoais, senhas, chaves, certificados privados, bancos ou protocolos de autorização.
+        Revise e remova dados pessoais e credenciais de qualquer mensagem ou trecho de log. Use dados sintéticos para explicar o problema.
+  - type: input
+    id: version
+    attributes:
+      label: Versão instalada
+      description: Informe a versão mostrada no programa ou o pacote utilizado.
+      placeholder: v1.11.0
+    validations:
+      required: true
+  - type: dropdown
+    id: role
+    attributes:
+      label: Computador e função
+      options:
+        - Servidor PC 4 — acervo, administração ou vídeos
+        - Acesso PC 1 — captura
+        - Acesso PC 2 — captura
+        - Acesso PC 3 — captura
+        - Exibição PC 5 — fotos e bolhas
+        - Portal de downloads
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows e versão
+      description: Informe a edição e a versão exibidas pelo comando winver. Para o portal, informe também o navegador.
+      placeholder: Windows 11 Pro — versão indicada em winver
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Modo em uso
+      options:
+        - Testes internos locais
+        - Validação da instalação normal em rede
+        - Portal de downloads
+        - Outro — explicar nos passos
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Passos para observar o problema
+      description: Descreva a sequência com dados de teste. Não inclua a senha utilizada.
+      placeholder: |
+        1. Abri...
+        2. Escolhi...
+        3. Aconteceu...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: O que você esperava que acontecesse?
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: O que aconteceu de fato?
+      description: Copie apenas mensagens revisadas, sem dados pessoais ou credenciais.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Mensagem ou trecho de log sem dados sensíveis — opcional
+      description: Não anexe acervo, fotos ou vídeos de participantes. Remova nomes pessoais, senhas, chaves e outras credenciais antes de copiar o texto.
+      render: text
+    validations:
+      required: false
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Conferência antes de publicar
+      options:
+        - label: Revisei o relato e ele não contém imagens de participantes, dados pessoais ou credenciais.
+          required: true
