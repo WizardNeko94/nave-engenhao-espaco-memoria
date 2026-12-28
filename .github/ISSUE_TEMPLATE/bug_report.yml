@@ -11,8 +11,8 @@ body:
     id: version
     attributes:
       label: Versão instalada
-      description: Informe a versão mostrada no programa ou o pacote utilizado.
-      placeholder: v1.11.0
+      description: Informe a versão mostrada no instalador ou no programa.
+      placeholder: v1.14.0
     validations:
       required: true
   - type: dropdown
