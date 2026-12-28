@@ -1,47 +1,51 @@
-# Espaço Memória — Nave do Conhecimento do Engenhão
+# Espaço Memória
 
-Versões e suporte do projeto de captura de fotos e vídeos da Nave do Conhecimento do Engenhão, sob gestão da IDACO, no Rio de Janeiro/RJ.
+Versões e suporte do aplicativo de captura de fotos e vídeos em rede local para Windows 10 Pro ou Windows 11 Pro x64.
 
-**Versão atual: v1.13.0, destinada a testes internos.** Os termos institucionais ainda são minutas e precisam de preenchimento e aprovação antes do atendimento público. O teste interno simplificado não constitui autorização para esse atendimento.
+**Versão atual: v1.14.0, destinada a testes internos.** O fluxo simplificado não libera atendimento público. Os termos e os procedimentos para menores precisam de revisão institucional antes desse uso.
 
-## Baixar os pacotes
+## Baixar e instalar
 
-Acesse o [downloads no final do site do Sigil](https://wizardneko94.github.io/#espaco-memoria), informe a senha fornecida pelo responsável e escolha o pacote do computador:
+No final do [site do Sigil, na seção Espaço Memória](https://wizardneko94.github.io/#espaco-memoria), informe a senha fornecida pelo responsável e use o botão correspondente:
 
-| Pacote | Equipamento e função |
-| --- | --- |
-| **Servidor PC 4** | Acervo local, painel administrativo e vídeos aprovados em loop. Prepare este computador primeiro. |
-| **Acesso PCs 1, 2 e 3** | Postos com câmera para foto ou vídeo, revisão e envio ao acervo. |
-| **Exibição PC 5** | Tela de fotos em até seis bolhas móveis sobre um vídeo de fundo. |
+| Botão | Instalador | Computador e função |
+| --- | --- | --- |
+| **Servidor** | `Espaco-Memoria-Servidor-v1.14.exe` | PC 4: acervo, painel administrativo e vídeos aprovados em loop. Prepare primeiro. |
+| **Acesso** | `Espaco-Memoria-Acesso-v1.14.exe` | PC 1, 2 ou 3: escolha o número no assistente para preparar a captura. |
+| **Exibição** | `Espaco-Memoria-Exibicao-v1.14.exe` | PC 5: função fixa de fotos em bolhas. |
 
-Depois de baixar, extraia o ZIP inteiro e abra **COMECE-AQUI.txt**. O pacote do servidor orienta os testes internos e a preparação posterior da rede. Os componentes de execução são obtidos separadamente conforme o manual; não é necessário enviar arquivos ou dados de participantes ao GitHub.
+Cada EXE instala somente a sua função. Abra-o e siga as telas: não é necessário extrair arquivos ou separar scripts. A primeira preparação precisa de internet para baixar os componentes oficiais; os clientes recebem somente o quiosque, enquanto Node.js e FFmpeg pertencem ao servidor. Os EXEs ainda não têm assinatura digital do editor. Se o Windows impedir a abertura, peça à equipe técnica para avaliar o arquivo obtido pelo Sigil.
 
-Os cinco computadores usam Windows 10 Pro ou Windows 11 Pro, em versão de 64 bits e com suporte de segurança adequado. Na operação em rede, o PC 4 centraliza o acervo; os dados não ficam armazenados neste repositório.
+No PC 4, o assistente solicita permissão administrativa, apresenta a pasta, o IPv4 local e a porta, normalmente 8443. O destino padrão é `C:\EspacoMemoria\Servidor`; uma instalação antiga em `C:\EspacoMemoria` pode ser reconhecida se contiver `server.js`. Acompanhe o progresso e, ao concluir, use **Salvar configuração dos outros PCs** para guardar `configuracao-posto.nave` num pendrive da equipe. Esse arquivo contém somente o certificado público e o endereço, sem banco, mídia ou senhas.
 
-## Testes internos e atendimento público
+Nos assistentes Acesso e Exibição, selecione esse arquivo. Também são aceitos `servidor.json` com o CER na mesma pasta, ou o CER com a URL informada pela equipe. Compare o código SHA-256 mostrado com o do PC 4 e marque a confirmação apenas depois de conferir a igualdade. Essa etapa é obrigatória. Instale no usuário Windows que operará o posto; a confiança no certificado vale para esse usuário.
 
-O preparador do Servidor usa por padrão testes internos em HTTPS na rede, com pasta e contas próprias em `dados-testes-internos-rede`. Há também um iniciador opcional para testes locais isolados em localhost, com outra pasta. Seu fluxo é nome, termo único, aceite e foto/vídeo, sem solicitação de faixa etária. Os registros são identificados como teste e não comprovam maioridade ou autorização de responsável. Não misture essa base com o acervo normal.
+O assistente cria atalhos e **não inicia o servidor nem as telas automaticamente**. Abra o atalho do servidor no PC 4 e mantenha sua janela aberta. Depois do primeiro início, a equipe consulta as contas em `dados-testes-internos-rede/ACESSOS-INICIAIS.txt` e fornece a cada computador apenas sua senha. Use ADMIN no painel, VIDEOS na exibição do PC 4, CAPTURA1/2/3 nos acessos e FOTOS no PC 5.
 
-Na operação normal, a seleção de faixa etária e as proteções para menores permanecem. A instituição deve finalizar os termos, confirmar responsabilidades e prazos e validar a conferência das autorizações antes de liberar o uso público. Também é necessária a conferência real de câmeras, microfones, rede, certificados e telas.
+Os atalhos dos postos abrem o quiosque em tela cheia, acima das janelas comuns. **Ctrl+Q encerra o quiosque**; o fechamento comum fica bloqueado. Controles administrativos do Windows continuam disponíveis. O painel do PC 4 abre separadamente no navegador, depois de fechar a exibição quando necessário.
 
-Os atalhos dos postos abrem o aplicativo em modo quiosque. **Ctrl+Q encerra o quiosque**; o fechamento comum da janela fica bloqueado. Esse comportamento não impede o encerramento por controles de segurança do Windows, como Ctrl+Alt+Del, nem por um administrador. O painel de administração do PC 4 continua separado, no navegador.
+## Atualizar e validar
 
-## Versões publicadas aqui
+Pare o atendimento e o servidor, faça backup e execute o EXE da mesma função, selecionando a pasta correta da instalação existente. Dados, mídias, componentes e certificados existentes são preservados; a atualização não move nem apaga o acervo. O assistente rejeita uma pasta de outra função ou uma configuração de servidor divergente. Confira o destino com a equipe em vez de forçar a substituição.
 
-Este repositório público contém somente orientações, relatos de problemas e arquivos de distribuição cifrados. O código do programa e do portal é mantido separadamente no repositório privado `WizardNeko94/nave-engenhao-espaco-memoria-codigo`; seu acesso exige autorização no GitHub.
+Os testes internos usam HTTPS na rede e uma base própria em `dados-testes-internos-rede`. O fluxo continua nome, termo único, aceite e foto/vídeo, sem faixa etária; não comprova idade ou autorização de responsável. O modelo jurídico permanece 1.11. Não misture essa base com o acervo normal. A operação pública exige decisões institucionais, termos preenchidos, procedimento para menores e validação dos equipamentos.
 
-A [release v1.13.0](https://github.com/WizardNeko94/nave-engenhao-espaco-memoria/releases/tag/v1.13.0) contém:
+Os testes automatizados apoiam a revisão; confirme a instalação real, certificados, rede, webcams, microfones, áudio e comportamento das janelas nos cinco computadores. Os instaladores e os relatos de teste não contêm dados de participantes.
 
-- `Nave-Engenhao-Servidor-v1.11.zip.enc`
-- `Nave-Engenhao-Acesso-v1.11.zip.enc`
-- `Nave-Engenhao-Exibicao-v1.11.zip.enc`
+## Versões neste repositório
 
-Esses assets `.enc` não são ZIPs de instalação diretos. Use o portal: ele valida a senha no servidor e entrega o ZIP correspondente. Não publique aqui pacotes em claro, senhas, chaves, certificados privados, bancos ou acervos de participantes.
+O repositório público contém orientações, relatos de problemas e anexos cifrados. O código e os EXEs de recuperação ficam no repositório privado `WizardNeko94/nave-engenhao-espaco-memoria-codigo`, sujeito à autorização no GitHub.
 
-As próximas versões aparecerão em [Releases](https://github.com/WizardNeko94/nave-engenhao-espaco-memoria/releases). Atualizações devem seguir o manual da versão, com backup e preservação separada dos dados normais e dos testes internos.
+A [release v1.14.0](https://github.com/WizardNeko94/nave-engenhao-espaco-memoria/releases/tag/v1.14.0) usa os anexos:
+
+- `Espaco-Memoria-Servidor-v1.14.exe.enc`
+- `Espaco-Memoria-Acesso-v1.14.exe.enc`
+- `Espaco-Memoria-Exibicao-v1.14.exe.enc`
+
+Use os botões do Sigil: o serviço valida a senha e entrega o EXE correspondente. Os anexos `.enc` não são instaladores para abrir diretamente. Não publique pacotes em claro, senhas, chaves, certificados privados, bancos ou acervos de participantes. As próximas versões aparecem em [Releases](https://github.com/WizardNeko94/nave-engenhao-espaco-memoria/releases).
 
 ## Relatar um problema
 
-Abra um [relato de problema](https://github.com/WizardNeko94/nave-engenhao-espaco-memoria/issues/new?template=bug_report.yml) e informe a versão instalada, o computador/função, o Windows, os passos e o resultado esperado e observado.
+Abra um [relato de problema](https://github.com/WizardNeko94/nave-engenhao-espaco-memoria/issues/new?template=bug_report.yml) com versão, função/número do PC, Windows, passos e resultado esperado e observado.
 
-**As issues são públicas.** Não envie fotos, vídeos ou qualquer imagem de participantes; não inclua nomes pessoais, senhas, chaves, protocolos de autorização ou conteúdo do acervo. Se copiar uma mensagem ou trecho de log, revise e remova dados pessoais e credenciais. Descreva o problema com dados sintéticos sempre que possível. O GitHub não é o canal para pedidos sobre imagens de participantes; encaminhe-os à equipe responsável pelo espaço.
+**As issues são públicas.** Não envie fotos, vídeos, nomes pessoais, senhas, chaves, banco, protocolos de autorização ou conteúdo do acervo. Revise qualquer mensagem ou trecho de log antes de anexar e remova dados pessoais e credenciais. Use dados sintéticos na descrição. Pedidos sobre imagens de participantes devem ser encaminhados à equipe responsável pelo atendimento, fora das issues públicas.
